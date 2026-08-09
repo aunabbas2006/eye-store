@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awais Optics — Frames &amp; Lenses, Pakistan</title>
+<meta name="description" content="Awais Optics — quality eyewear frames and prescription lenses. Free delivery across Pakistan, cash on delivery, 7-day exchange.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <svg class="preloader-icon" viewBox="0 0 64 64" width="44" height="44" fill="none">
+    <circle cx="20" cy="34" r="12" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="44" cy="34" r="12" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M32 32c0-4 3-6 3-6" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M8 32c0-4 2-7 4-7" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M56 32c0-4-2-7-4-7" stroke="currentColor" stroke-width="2.5"/>
+  </svg>
+  <div class="preloader-count" id="preloaderCount">0</div>
+  <span>AWAIS OPTICS</span>
+</div>
+<div class="cursor" id="cursor"></div>
+<div class="cross cross-tl" style="--cd:0"></div>
+<div class="cross cross-tr" style="--cd:1"></div>
+<div class="cross cross-bl" style="--cd:2"></div>
+<div class="cross cross-br" style="--cd:3"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">AWAIS<span>OPTICS</span></a>
+    <nav class="nav-links">
+      <a href="#shop" data-nav="shop">Frames</a>
+      <a href="#lenses" data-nav="lenses">Lenses</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#shop">Frames</a>
+    <a href="#lenses">Lenses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="scroll-bar"><div class="scroll-bar-fill" id="scrollBar"></div></div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow reveal"><span class="dot"></span>Est. Lahore, Pakistan</div>
+      <h1>
+        <span class="line"><span class="line-inner" style="--d:0">SEE LAHORE</span></span>
+        <span class="line"><span class="line-inner" style="--d:1">IN FOCUS</span></span>
+      </h1>
+      <p class="reveal" style="--d:3">Frames and prescription lenses, made simple. Free delivery across Pakistan, cash on delivery, 7-day exchange.</p>
+      <div class="hero-actions reveal" style="--d:4">
+        <a href="#shop" class="btn-primary" data-cursor>Shop Frames</a>
+        <a href="#lenses" class="btn-ghost" data-cursor>See Lens Options</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal" style="--d:2" id="heroVisual">
+      <div class="hero-visual-inner" id="heroVisualInner">
+        <img src="https://images.unsplash.com/photo-1614715838608-dd527c46231d?q=80&w=1200&auto=format&fit=crop" alt="Awais Optics frame">
+      </div>
+      <div class="hero-tag">No. 01 — Clark Round</div>
+    </div>
+    <a class="scroll-cue" href="#shop" aria-label="Scroll to shop">
+      <span>Scroll</span>
+      <svg width="12" height="18" viewBox="0 0 12 18" fill="none"><path d="M6 1v15M1 11l5 5 5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Free Delivery — All Pakistan</span>
+      <span>Cash on Delivery</span>
+      <span>7-Day Easy Exchange</span>
+      <span>1-Year Frame Warranty</span>
+      <span>Free Delivery — All Pakistan</span>
+      <span>Cash on Delivery</span>
+      <span>7-Day Easy Exchange</span>
+      <span>1-Year Frame Warranty</span>
+    </div>
+  </div>
+
+  <section class="shop" id="shop">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>01 — Catalog</div>
+        <h2>Frames</h2>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="kids">Kids</button>
+        <button class="filter-btn" data-filter="sunglasses">Sunglasses</button>
+      </div>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="lenses" id="lenses">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>02 — Add-ons</div>
+        <h2>Lens Options</h2>
+      </div>
+      <p class="section-sub">Every frame ships with standard single-vision lenses. Upgrade at checkout — just tell us on WhatsApp.</p>
+    </div>
+    <div class="lens-grid" id="lensGrid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="eyebrow reveal"><span class="dot"></span>03 — About</div>
+      <h2 class="reveal" style="--d:1">Clarity, Without<br>the Markup</h2>
+      <p class="reveal" style="--d:2">Awais Optics sources and fits frames for everyday Pakistan — students, office workers, families. No showroom markup, no pressure sale. Pick a frame, tell us your prescription, we deliver to your door.</p>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <h2 class="reveal">Not sure what fits?</h2>
+    <p class="reveal" style="--d:1">Send us a photo on WhatsApp and we'll recommend a frame shape for your face.</p>
+    <a id="ctaWhatsapp" class="btn-primary reveal" style="--d:2" target="_blank" rel="noopener" data-cursor>Chat on WhatsApp</a>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <div class="logo">AWAIS<span>OPTICS</span></div>
+      <p>Frames &amp; lenses for everyday Pakistan.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>WhatsApp: <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">0310 8512990</a></p>
+      <p>Email: <a href="mailto:awaisoptics412@gmail.com">awaisoptics412@gmail.com</a></p>
+      <p>Lahore, Pakistan</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Awais Optics. All rights reserved.</div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>Your Cart</h3>
+    <button id="cartClose" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span id="cartSubtotal">Rs. 0</span>
+    </div>
+    <a id="checkoutBtn" class="btn-primary btn-block" target="_blank" rel="noopener">Checkout on WhatsApp</a>
+  </div>
+</aside>
+
+<a id="whatsappFab" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16.001 3C9.107 3 3.5 8.607 3.5 15.5c0 2.29.62 4.44 1.7 6.29L3 29l7.4-2.15a12.4 12.4 0 0 0 5.6 1.35c6.894 0 12.5-5.607 12.5-12.5S22.895 3 16.001 3Zm0 22.7c-1.87 0-3.63-.5-5.15-1.38l-.37-.22-4.4 1.28 1.3-4.28-.24-.4a10.1 10.1 0 0 1-1.54-5.42c0-5.66 4.63-10.28 10.4-10.28 5.76 0 10.4 4.62 10.4 10.28 0 5.66-4.64 10.28-10.4 10.28Zm5.7-7.63c-.31-.16-1.84-.9-2.12-1.01-.29-.1-.5-.16-.7.16-.21.31-.8 1-.98 1.22-.18.2-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.53-1.83-1.72-2.14-.18-.31-.02-.48.14-.63.14-.14.31-.36.47-.55.16-.18.2-.31.31-.52.1-.2.05-.39-.02-.55-.08-.16-.7-1.7-.96-2.32-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.2 2.22 3.4 5.38 4.77.75.32 1.34.52 1.8.66.76.24 1.44.21 1.99.13.6-.09 1.84-.75 2.1-1.48.26-.72.26-1.34.18-1.47-.07-.13-.28-.21-.6-.36Z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
